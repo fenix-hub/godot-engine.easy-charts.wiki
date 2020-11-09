@@ -32,11 +32,11 @@ To plot a static chart, we will fetch our data from a .csv file
 ![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_9L4wa0R9tg.png)
 2. Look for the "pie.csv" file inside the addon folder (you can copy the path you see in the image)  
 ![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_Qx1FdaB32L.png)
-![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_qqshX31KWK.png)
 3. **change the delimiter to a single comma**, and add change some other values as you like (colors, name, etc.)  
+![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_qqshX31KWK.png)
 ![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_32Z0N43l7Y.png)
-![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_mihx9kGlnT.png)
-4. Add a script to the Control root of our scene, and just call the function "plot()" on the PieChart node to plot the data contained in the source  
+4. Add a script to the Control root of our scene, and just call the function "plot()" on the PieChart node to plot the data contained in the source
+![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_mihx9kGlnT.png)  
 ![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_Y3sd7gwcwN.png)
 5. Save the scene and press F5 or F6  
 ![](https://github.com/fenix-hub/godot-engine.easy-charts/blob/dev/imgs/tutorial_piechart_1/godot.windows.opt.tools.64_8BqxNL85m7.png)
