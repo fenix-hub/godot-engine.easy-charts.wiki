@@ -13,7 +13,7 @@ _Let's assume that the plugins has already been installed and activated properly
 - - [Static Data plotting from Code](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#static-data-plotting-from-code)
 - - [Static Data plotting without a source file](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#static-data-plotting-without-a-source-file) 
 - [Customization](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#customize-the-scene,-add-a-legened)
-- [Dynamic data plotting](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#dynamic-data-plotting)
+- [Dynamic data plotting](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#customize-the-scene-add-a-legend)
 
 ## Setup the scene
 We are going to work with a `PieChart`, which is a Control type of Chart. So we are going to need a Control scene setup.    
