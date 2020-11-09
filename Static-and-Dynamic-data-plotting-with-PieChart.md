@@ -9,7 +9,7 @@ _Let's assume that the plugins has already been installed and activated properly
 
 ### Contents
 - [Setup the scene](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#setup-the-scene)
-- [Static Data plotting from Inspector](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart/_edit#static-data-plotting-from-inspector)
+- [Static Data plotting from Inspector](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#static-data-plotting-from-inspector)
 - - [Static Data plotting from Code](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#static-data-plotting-from-code)
 - - [Static Data plotting without a source file](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#static-data-plotting-without-a-source-file) 
 - [Customization](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart#customize-the-scene,-add-a-legened)
