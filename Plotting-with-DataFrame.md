@@ -1,4 +1,3 @@
-# Plotting with DataFrame
 `DataFrame` is a class implemented by this plugin.  
 It uses a `Matrix` to hold chart data in a simple and accessible structure, adding an `header` (an Array of strings or characters to identify columns) and an `index` (an Array of strings or characters to identify rows) to plot a chart with contextual information, or just to print it in a presentable way.  
 _DataFrame and Matrix are classes you may use if you want to plot charts from code. If you are just interested in plotting charts using files (.CSV), [referr to this other section]() instead._
