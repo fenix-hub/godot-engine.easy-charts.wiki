@@ -3,10 +3,12 @@ It uses a `Matrix` to hold chart data in a simple and accessible structure, addi
 _DataFrame and Matrix are classes you may use if you want to plot charts from code. If you are just interested in plotting charts using files (.CSV), [referr to this other section]() instead._
 
 _Table of contents:_
-1. What's a `Matrix`
-2. What's a `DataFrame`
-3. (Example) Use a `DataFrame` to plot a `PieChart`
-4. (Example) Use a `DataFrame` to plot a `RadarChart`
+1. [What's a `Matrix`](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Plotting-with-DataFrame#1-whats-a-matrix)
+2. [What's a `DataFrame`(https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Plotting-with-DataFrame#1-whats-a-dataframe)
+3. [(Example) Use a `DataFrame` to plot a `PieChart`()
+4. [(Example) Use a `DataFrame` to plot a `RadarChart`]()
+
+***
 
 ## 1. What's a `Matrix`
 > If you have ever dealt with MatLAB or python ML libraries, you already know where this is going. Otherwise, I'll make things easier for you. 
