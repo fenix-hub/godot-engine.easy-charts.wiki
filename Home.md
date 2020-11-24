@@ -1,4 +1,11 @@
 Welcome to the godot-engine.easy-charts wiki!
 Here are some useful pages:
 
+1. Plotting with `DataFrame`
+   1. What's a `Matrix`
+   2. What's a `DataFrame`
+   3. (Example) Use a `DataFrame` to plot a `PieChart`
+   4. (Example) Use a `DataFrame` to plot a `RadarChart`
+
+
 - Static and Dynamic data plotting with PieChart
