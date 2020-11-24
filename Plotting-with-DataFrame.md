@@ -4,8 +4,8 @@ _DataFrame and Matrix are classes you may use if you want to plot charts from co
 
 _Table of contents:_
 1. [What's a `Matrix`](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Plotting-with-DataFrame#1-whats-a-matrix)
-2. [What's a `DataFrame`(https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Plotting-with-DataFrame#2-whats-a-dataframe)
-3. [(Example) Use a `DataFrame` to plot a `PieChart`()
+2. [What's a `DataFrame`](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Plotting-with-DataFrame#2-whats-a-dataframe)
+3. [(Example) Use a `DataFrame` to plot a `PieChart`]()
 4. [(Example) Use a `DataFrame` to plot a `RadarChart`]()
 
 ***
