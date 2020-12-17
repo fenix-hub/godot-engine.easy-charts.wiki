@@ -6,6 +6,4 @@ Here are some useful pages:
    2. What's a `DataFrame`
    3. (Example) Use a `DataFrame` to plot a `PieChart`
    4. (Example) Use a `DataFrame` to plot a `RadarChart`
-
-
-- Static and Dynamic data plotting with PieChart
+2. [Static and Dynamic data plotting with PieChart](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/Static-and-Dynamic-data-plotting-with-PieChart)
