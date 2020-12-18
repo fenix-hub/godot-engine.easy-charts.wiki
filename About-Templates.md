@@ -1,4 +1,3 @@
-About templates
 Templates are defined in a .json file, and the format is pretty straight forward.
 However, adding custom templates is not yet recommended, since it would require to edit the Charts scripts. Templates are anyway accessible and customizable.
 
