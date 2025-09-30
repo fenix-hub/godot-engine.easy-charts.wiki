@@ -1,3 +1,9 @@
+$${\color{red}Important \space \color{red}Notice}$$
+
+$${\color{red}We \space have \space moved \space our \space documentation \space }$$
+[here](https://fenix-hub.github.io/godot-engine.easy-charts/)
+
+<details>
 Welcome to the godot-engine.easy-charts wiki!
 Here are some useful pages:
 
@@ -10,3 +16,4 @@ Here are some useful pages:
 3. [About Templates](https://github.com/fenix-hub/godot-engine.easy-charts/wiki/About-Templates)
 
 ![Group-4](https://user-images.githubusercontent.com/45271396/215348215-02d6a6d2-24f3-4343-91f9-cc168399c8f6.svg)
+</details>
